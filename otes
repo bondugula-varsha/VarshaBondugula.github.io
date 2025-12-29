@@ -1,0 +1,80 @@
+
+				<!-- Main -->
+					<div id="main">
+
+						<!-- Intro -->
+							<article id="intro">
+								<h2 class="major">Intro</h2>
+								<span class="image main"><img src="images/pic01.jpg" alt="" /></span>
+								<p>Hi, I’m Varsha, a Java engineer with a strong background in enterprise systems, production support, and backend development. 
+									I’ve worked across implementation engineering, troubleshooting, configuration management, release management and application development, with hands-on experience building and supporting Spring Boot microservices, event-driven systems, and cloud-based platforms.</p>
+								<p>Checkout my <a href="#work">awesome work</a></p>
+							</article>
+
+						<!-- Work -->
+							<article id="work">
+								<h2 class="major">Work</h2>
+								<span class="image main"><img src="images/pic02.jpg" alt="" /></span>
+								<p>I work on backend systems from build to production, with a strong focus on system reliability, troubleshooting, and integration. My experience includes both developing new services and supporting complex, high-availability platforms in production.</p>
+						<!-- Posts -->
+							<section class="posts">
+								<article>
+									<header>
+										<span class="date">November 2022- present </span>
+										<h2><a href="#">Kroger <br />
+								</a></h2>
+									</header>
+									<a href="#" class="image fit"><img src="images/pic02.jpg" alt="" /></a>
+									<p>I am working on an amazing and challenging project called “Criteria Domain”. It is a core merchandising service at Kroger that enables dynamic items and location targeting across business 
+									functions like Offers, Pricing, and Loyalty by using rule-based criteria instead of static lists.</p>
+									<ul class="actions special">
+										<li><a href="#krogerLearnMore" class="button">Learn more</a></li>
+									</ul>
+								</article>
+								<article>
+									<header>
+										<span class="date"> August 2019 - November 2022 </span>
+										<h2><a href="#">Fiserv<br />
+										</a></h2>
+									</header>
+									<a href="#" class="image fit"><img src="images/pic03.jpg" alt="" /></a>
+									<p>“EPP”, Enterprise Payment Platform is a real time payment system used by various banks across the world. </p>
+									<ul class="actions special">
+										<li><a href="#FiservLearnMore" class="button">Learn more</a></li>
+									</ul>
+								</article>
+								
+							</section>
+						
+
+
+
+
+								<nav>
+							<ul>
+								<li><a href="#Kroger">Kroger Digital & Technology | Software Developer | November 2022 – Present</a></li>
+							<article id="Kroger">
+								<h2 class="major">Kroger</h2>
+								<!--<span class="image main"><img src="images/pic01.jpg" alt="" /></span>-->
+								<p>I am working on an amazing and challenging project called “Criteria Domain”. It is a core merchandising service at Kroger that enables dynamic items and location targeting across business 
+									functions like Offers, Pricing, and Loyalty by using rule-based criteria instead of static lists.</p>
+								<p>Checkout my <a href="#work">awesome work</a></p>
+							</article>
+
+								<!-- <p>I am working on an amazing and challenging project called “Criteria Domain”. It is a core merchandising service at Kroger that enables dynamic items and location targeting across business 
+									functions like Offers, Pricing, and Loyalty by using rule-based criteria instead of static lists. <a href="#work">Find more</a></p> -->
+								<li><a href="#Fiserv">Fiserv | Implementation Engineer |  August 2019 - November 2022</a></li>
+								<li><a href="#JPMC">JP Morgan Chase | Java Developer |  December 2018 - August 2019</a></li>
+							</ul>
+						</nav>
+
+								<p><strong>Kroger Digital & Technology | Software Developer | November 2022 – Present </strong></p>
+								<p>“Criteria Domain” is a core merchandising service at Kroger that enables dynamic items and location targeting across business 
+									functions like Offers, Pricing, and Loyalty by using rule-based criteria instead of static lists. </p>
+								<p><strong>Fiserv | Implementation Engineer |  August 2019 - November 2022  </strong></p>
+								<p>“EPP”, Enterprise Payment Platform is a real time payment system used by various banks across the world. </p>
+								<p><strong>JP Morgan Chase | Java Developer |  December 2018 - August 2019</strong></p>
+								<p>“SEPA”, Single Euro Payment System is an instant credit system used for euro denominated transactions used in various countries 
+									within the European Union as well as countries like Norway, Iceland. </p>
+
+									
